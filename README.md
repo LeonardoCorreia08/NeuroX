@@ -23,7 +23,7 @@ O endereço será atualizado quando a página estiver publicada.
 
 ## Como usar
 
-1. Abra o Beholder pelo link da página.
+1. Abra o NeuroX pelo link da página.
 2. Permita o acesso à câmera quando o navegador solicitar.
 3. Toque ou clique em **Ativar câmera**.
 4. Posicione o rosto diante da câmera e aguarde a visualização aparecer.
@@ -33,7 +33,7 @@ Para uma experiência melhor, utilize um ambiente bem iluminado, mantenha o rost
 
 ## Compatibilidade
 
-O Beholder foi preparado para funcionar em navegadores modernos de computadores e dispositivos móveis, incluindo versões atuais do Chrome, Edge, Firefox e Safari. O funcionamento depende dos recursos disponíveis no aparelho e no navegador.
+O NeuroX foi preparado para funcionar em navegadores modernos de computadores e dispositivos móveis, incluindo versões atuais do Chrome, Edge, Firefox e Safari. O funcionamento depende dos recursos disponíveis no aparelho e no navegador.
 
 O acesso à câmera normalmente exige que a página seja aberta por uma conexão segura (**HTTPS**). Por isso, a versão publicada no GitHub Pages é a forma recomendada de acesso. Ao abrir o arquivo diretamente no dispositivo, o navegador pode bloquear a câmera.
 
@@ -41,8 +41,6 @@ Se a câmera não iniciar, confira as permissões do site nas configurações do
 
 ## Uma experiência visual e educativa
 
-O Beholder foi pensado como uma ferramenta de exploração visual. As imagens são representações digitais para fins educativos e demonstrativos; não substituem exames, avaliações ou orientações de profissionais de saúde.
+O NeuroX foi pensado como uma ferramenta de exploração visual. As imagens são representações digitais para fins educativos e demonstrativos; não substituem exames, avaliações ou orientações de profissionais de saúde.
 
----
 
-**Desenvolvido por the Beholder**
