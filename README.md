@@ -17,7 +17,7 @@ A visualização acompanha os movimentos do rosto pela câmera. Em algumas inter
 ## Como acessar
 
 **Acesse o NeuroX por este link:**  
-[INSIRA AQUI O LINK DA PÁGINA NO GITHUB.IO]
+[[[LINK](https://leonardocorreia08.github.io/NeuroX/)]]
 
 O endereço será atualizado quando a página estiver publicada.
 
