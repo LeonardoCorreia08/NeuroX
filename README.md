@@ -1,6 +1,6 @@
 # NeuroX
 
-O **Beholder** é uma experiência interativa que permite visualizar elementos da anatomia da cabeça sobre a imagem capturada pela câmera. A proposta é explorar, de forma visual e intuitiva, estruturas como o esqueleto, o cérebro e os músculos, aproximando tecnologia e conhecimento do corpo humano.
+O **NeuroX** é uma experiência interativa que permite visualizar elementos da anatomia da cabeça sobre a imagem capturada pela câmera. A proposta é explorar, de forma visual e intuitiva, estruturas como o esqueleto, o cérebro e os músculos, aproximando tecnologia e conhecimento do corpo humano.
 
 ## O que você pode explorar
 
