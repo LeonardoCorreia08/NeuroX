@@ -16,7 +16,7 @@ A visualização acompanha os movimentos do rosto pela câmera. Em algumas inter
 
 ## Como acessar
 
-**Acesse o Beholder por este link:**  
+**Acesse o NeuroX por este link:**  
 [INSIRA AQUI O LINK DA PÁGINA NO GITHUB.IO]
 
 O endereço será atualizado quando a página estiver publicada.
